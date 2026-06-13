@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar layout</title>
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+        background-color: #232531;
+      }
+      .navbar {
+        background-color: #a59e9e;
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 30px;
+        align-items: center;
+        margin: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px #919acf;
+      }
+      .navbar h2 {
+        color: #23336b;
+        font-style: italic;
+      }
+      .navbar ul {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        list-style: none;
+        gap: 20px;
+      }
+      .navbar li {
+        font-family: Arial, Helvetica, sans-serif;
+        font-style: italic;
+      }
+      .navbar a {
+        color: #23336b;
+        text-decoration: none;
+      }
+      .navbar a:hover {
+        color: #ced4f1;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2>Kaumudi.dev</h2>
+      <div>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </body>
+</html>
